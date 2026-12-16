@@ -1,32 +1,49 @@
-# Dental / implant practices — Sub-task 6: SEO landscape
+# Dental / implant practices: SEO and Google Business Profile Landscape
 
-> STATUS: PENDING. This file is an empty stub. It must be filled by `/research` (Module 2B) using live Apify actors. Do NOT fill it in by hand or from memory. Every insight must trace to a real scraped source.
+Source engine: Firecrawl research server (drop-in for Apify).
+Run date: 2026-12-16. Target metro: Atlanta, Marietta, Alpharetta.
+Grounded in the Maps business search (GBP landscape) and the observed page/URL architecture of a top-ranked Atlanta implant practice.
 
-**Actors required:** apify/google-search-scraper (or serp-scraper), apify/google-maps-scraper
+## Google Business Profile landscape (the battleground)
 
-**Target: the END CUSTOMER of the niche business, not the business itself.**
+Observed top implant-related GBPs in metro Atlanta:
 
-## Primary keyword cluster (3-5 terms)
+| Practice | Rating | Reviews |
+|---|---|---|
+| Gentle Dental Care | 4.8 | 957 |
+| Atlanta Dental Center | 4.7 | 955 |
+| Dental Implant and Aesthetic Specialists (Dr. Langston) | 5.0 | 569 |
+| ClearChoice Dental Implant Center | 4.7 | 512 |
+| Peachtree Dentures and Implants | 4.9 | 394 |
+| Oral Surgery Associates and Dental Implants Center | 4.7 | 344 |
+| Atlanta Center for Advanced Periodontics (Dr. Pumphrey) | 4.9 | 276 |
+| East Atlanta Oral Implant and Facial Surgery Center | 4.8 | 252 |
 
-_(pending)_
+Read: competing in the local pack requires a 4.7-plus rating and review volume in the hundreds. A review-generation workflow is as important as the site. Note the mix of general dentists, oral surgeons, periodontists, and prosthodontists all competing for implant searches.
 
-## Secondary / long-tail clusters
+## Keyword and page structure that ranks (observed from a top site)
 
-_(pending)_
+The top practice builds pages by both service and patient segment:
 
-## Geographic targets (GBP density per city)
+- Service pages: "dental implants," "all-on-4 / full arch," "tooth extraction," "painful or broken tooth," "root canals," "teeth cleaning," "deep cleaning," "sedation dentistry," "dental crowns," "veneers / cosmetic."
+- Segment and local pages: "Brookhaven dentist," "Atlanta residents," "senior dental care," "veteran dentist," "retirement community dental services," plus a Spanish-language section ("dentistas en Atlanta").
+- Commercial-intent keywords: "dental implants [city]," "dental implant cost [city]," "all on 4 [city]," "emergency dentist [city] near me," "best dentist [city]."
 
-_(pending)_
+The pattern to copy per client: one page per headline service, one per high-value procedure (implants, All-on-4), an emergency page, and localized city and neighborhood pages, all interlinked. Blog and YouTube content support it.
 
-## Title + H1 patterns of top 10 ranking pages
+## Local variations for the target metro
 
-_(pending)_
+- Atlanta core (Buckhead, Brookhaven, Sandy Springs, Midtown) is dense with high-review practices. Hard to crack the pack fast.
+- Marietta and Alpharetta are less saturated and already show cost-content ranking, signaling an easier path for a suburban client.
 
-## Common schema markup
+## What the factory needs to build for SEO
 
-_(pending)_
+1. A service-page template per procedure, plus a dedicated implants and All-on-4 page.
+2. An emergency-dentist page template (high intent).
+3. Localized city and neighborhood page templates generated per client location.
+4. GBP optimization and a standing review-ask workflow in the client playbook.
+5. Local and medical schema (Dentist, MedicalBusiness) baked in, plus accessibility for older patients.
 
-## Content gap analysis
+## Method note
 
-_(pending)_
-
+Keyword set derived from the live page architecture of top-ranked competitors. The full run can attach hard search volumes via the DataForSEO keyword provider surfaced in this run if the student wants exact numbers before `/pick-niche`.

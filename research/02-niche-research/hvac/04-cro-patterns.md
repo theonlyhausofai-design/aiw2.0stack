@@ -1,32 +1,38 @@
-# Home services / HVAC — Sub-task 4: CRO patterns that win
+# Home services / HVAC: Conversion Structure and CRO
 
-> STATUS: PENDING. This file is an empty stub. It must be filled by `/research` (Module 2B) using live Apify actors. Do NOT fill it in by hand or from memory. Every insight must trace to a real scraped source.
+Source engine: Firecrawl research server (drop-in for Apify).
+Run date: 2026-12-16. Target metro: Atlanta, Marietta, Alpharetta.
+Grounded in a live scrape of PV Heating's homepage plus the Estes review sample and the agency landscape.
 
-**Actors required:** apify/website-content-crawler (top niche sites + agency-built sites, desktop + mobile screenshots)
+## The winning page order (top-rated site, observed)
 
-**Target: the END CUSTOMER of the niche business, not the business itself.**
+1. Hero: rating badges and review count, reliability headline, two CTAs (Book Service Online, click-to-call phone). Phone in the sticky header.
+2. Trust-number strip: plan members, 99% recommend, 1-hour urgent response time.
+3. "Everything under one roof": service categories (AC and Heat, Plumbing, Electrical, Indoor Air Quality), each a card with its own Schedule Service button.
+4. Brand story: honest advice, quality workmanship, family-owned, technician training.
+5. Reviews and video testimonials: real named local homeowners, "over 3,000 five-star Google reviews."
+6. Offers and financing: tune-up specials, 0% financing, maintenance plans.
+7. Booking: online scheduler (PV uses a ServiceTitan modal) plus phone everywhere.
 
-## Most common section order
+## CRO mechanics that matter in this niche
 
-_(pending)_
+- Click-to-call is the primary conversion. Many visitors are stressed and want to call now. A sticky, tap-to-call phone number on mobile is the single most important element.
+- The rating and review count convert. Lead with them. This niche literally picks the top-reviewed local result.
+- Fast-response and same-day promises reduce hesitation for urgent visitors.
+- Upfront-pricing and warranty statements overcome the "I'll be overcharged" fear. "Price before we start," "2-year warranty."
+- Financing visible near replacement content turns a $7,000-plus quote into a monthly payment, which closes.
+- Online booking as a second path for non-urgent jobs (tune-ups, quotes). Capture the planners too.
+- Named technicians and video testimonials build the personal, local trust the reviews show matters.
+- Service-and-city page structure drives the local SEO that feeds the whole funnel.
 
-## Hero composition
+## Friction points to engineer out
 
-_(pending)_
+- Phone number not instantly visible or not tap-to-call on mobile. Fatal in this niche.
+- A long form as the only contact path. Offer call, text, and a short "request service" form, in that priority.
+- No pricing or financing signal. Silence amplifies the overcharge fear. Show diagnostic fee, "price before we start," and financing.
+- Slow or heavy mobile pages. Stressed, on-phone visitors bounce.
+- No reviews on the page. In HVAC this reads as untrustworthy.
 
-## Trust stack ordering
+## Factory CRO checklist (HVAC template, Module 2D)
 
-_(pending)_
-
-## Form patterns
-
-_(pending)_
-
-## Sticky elements
-
-_(pending)_
-
-## Divergence from the universal converting wireframe (Appendix B3)
-
-_(pending)_
-
+A client HVAC site must ship with: a sticky tap-to-call header, a rating-and-review-count block above the fold, a fast-response/same-day promise, an upfront-pricing and warranty statement, a visible financing block near replacement content, online booking plus call and text paths, named-tech and review proof, and a service-plus-city page structure for local SEO.

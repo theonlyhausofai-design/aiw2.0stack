@@ -1,24 +1,43 @@
-# Dental / implant practices — Sub-task 7: Money math
+# Dental / implant practices: Money Math
 
-> STATUS: PENDING. This file is an empty stub. It must be filled by `/research` (Module 2B) using live Apify actors. Do NOT fill it in by hand or from memory. Every insight must trace to a real scraped source.
+Source engine: Firecrawl research server (drop-in for Apify).
+Run date: 2026-12-16. Target metro: Atlanta, Marietta, Alpharetta.
 
-**Actors required:** agency case studies (Sub-task 1) + transaction signals (Sub-task 2)
+The end customer is a patient replacing teeth. This is the highest-ticket niche in the study, which changes everything about the math.
 
-**Target: the END CUSTOMER of the niche business, not the business itself.**
+## 1. What the end customer pays
 
-## Average ticket size (USD)
+- Single tooth implant in Atlanta: $3,000 to $6,000 per tooth. All-in (surgery and anesthesia) can reach $7,000 to $8,000.
+- National single-implant average: about $2,143, range $1,646 to $4,175.
+- Full-arch All-on-4: roughly $12,500 to $35,000 per arch in metro Atlanta. 2024 national survey average about $15,176 per arch.
+- Replacing each tooth separately across a full arch could run $60,000 to $100,000+, which is why All-on-4 is sold as the value option.
+- Full-mouth (both arches) commonly $25,000 to $70,000+.
 
-_(pending)_
+These are among the largest discretionary health purchases a normal household makes. Financing (CareCredit, PatientFi, in-house plans) is standard and expected.
 
-## Estimated close rate per qualified lead
+## 2. What a won client (the practice) is worth to the student
 
-_(pending)_
+- A single full-arch case is $12,500 to $35,000 of revenue from one patient. One extra arch case a month from a better website is a transformational number for the practice.
+- Even a handful of single implants or new patients a month is thousands in new revenue.
+- The lifetime value of a retained dental patient (cleanings, crowns, family members) is very high, and this niche runs heavily on referrals, as the reviews show.
 
-## Leads needed per month for a meaningful outcome
+A practice that books even one extra high-value consult a month from the website has paid for the student many times over.
 
-_(pending)_
+## 3. Student ROI framing
 
-## One-sentence ROI pitch the student can say to a prospect
+- At $3,000 setup plus $497 per month, the entire year of the student's fee is less than the margin on a single full-arch case.
+- The pitch writes itself: "One extra implant consult pays for us for a year."
+- Because the stakes per patient are so high, this niche can justify a higher offer than the student's standard if she wants, but the standard offer already looks trivially cheap against the revenue.
 
-_(pending)_
+## 4. Caution
 
+- High ticket means long consideration and more trust friction, so the website's job is lead capture and consult booking, not instant sales. Measure success in booked consults, not direct conversions.
+- Insurance and financing clarity materially affect conversion. Build them in.
+
+## Sources
+
+- poncedentalstudio.com (Atlanta single-implant and All-on-4 per-arch pricing)
+- precisionosga.com (same-day full-arch $12,500 to $30,000 per arch)
+- camenzulidental.com and smyrnadentalstudio.com (full-arch ranges, 2024 survey average $15,176)
+- carecredit.com (national single-implant average and financing)
+- jawimplant.com (Alpharetta implant fee schedule)

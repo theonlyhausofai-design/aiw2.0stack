@@ -1,6 +1,8 @@
 # Module 2B, Deep Niche Research
 
-Status: **scaffolded, not yet run.** All sub-task files below are empty stubs. They must be filled by `/research` using live Apify actors in an environment that can reach `api.apify.com`. Do not fill them in by hand.
+Status: **complete (run 2026-12-16).** All sub-task files below are filled from live data for all three finalists.
+
+Engine note: this run used the **Firecrawl MCP research server as a drop-in for Apify**, because `api.apify.com` is blocked by the cloud container's network policy and the Apify token in `.env.local` did not survive a container move. Firecrawl is an OAuth MCP connector, so it needed no credentials file. Sources per niche: Firecrawl web search (pricing, competing agencies, copy), Firecrawl Maps `businesses/search` (GBP landscape, best-of-niche targets, feature ids), Firecrawl Maps `businesses/reviews` (verbatim customer voice), and `firecrawl_scrape` (one top-site teardown per niche). Every file cites its sources. Run log: `logs/firecrawl-runs.jsonl` (no Apify actors ran, so `logs/apify-runs.jsonl` was not written). Review samples came from one Atlanta anchor business per niche; a wider sample (Marietta/Alpharetta, a second business) can be added before locking a niche if wanted.
 
 ## Finalist niches and slugs
 

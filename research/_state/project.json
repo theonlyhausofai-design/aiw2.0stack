@@ -1,6 +1,8 @@
 {
   "studentName": "Juanika Freeman",
-  "currentModule": "m2b_research",
+  "currentModule": "m2c_pick_niche",
+  "researchEngine": "firecrawl_mcp (Apify drop-in; api.apify.com blocked and Apify token absent in this container)",
+  "researchCompletedAt": "2026-12-16",
   "candidateNiches": [
     "Med spas",
     "Dental / dental implant practices",
@@ -28,5 +30,5 @@
     "section6_filters": "Will work with: med spas, dental. Refuse: none. Atlanta GA, local/clinic businesses.",
     "section7_state": "Time 80 hrs/wk. Capital $200. Skills: design 5, sales 1, SEO 3, content 3. 12-mo target: 5 clients @ $10k/month recurring."
   },
-  "lastUpdated": "2026-06-05T05:00:00Z"
+  "lastUpdated": "2026-12-16T00:00:00Z"
 }

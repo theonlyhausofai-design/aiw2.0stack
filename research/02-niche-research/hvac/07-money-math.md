@@ -1,24 +1,40 @@
-# Home services / HVAC — Sub-task 7: Money math
+# Home services / HVAC: Money Math
 
-> STATUS: PENDING. This file is an empty stub. It must be filled by `/research` (Module 2B) using live Apify actors. Do NOT fill it in by hand or from memory. Every insight must trace to a real scraped source.
+Source engine: Firecrawl research server (drop-in for Apify).
+Run date: 2026-12-16. Target metro: Atlanta, Marietta, Alpharetta.
 
-**Actors required:** agency case studies (Sub-task 1) + transaction signals (Sub-task 2)
+The end customer is a homeowner. Spend splits between small urgent repairs and large planned replacements.
 
-**Target: the END CUSTOMER of the niche business, not the business itself.**
+## 1. What the end customer pays
 
-## Average ticket size (USD)
+- AC repair, metro Atlanta: $145 to $1,565, typical job around $250.
+- Diagnostic visit: about $150, often waived if they proceed with the repair.
+- Furnace repair: many common repairs start around $250, usually flat-rate by the job.
+- Full system replacement (AC plus gas furnace): $7,000 to $14,500; central AC-and-furnace replacement averages about $7,508 in Atlanta, range roughly $5,005 to $12,513.
+- The "$5,000 rule" governs repair vs. replace decisions, so replacement quotes cluster in the $5,000 to $15,000 band.
+- Financing (often 0% for 5 years) is standard on replacements and materially drives conversion.
 
-_(pending)_
+## 2. What a won client (the HVAC company) is worth to the student
 
-## Estimated close rate per qualified lead
+- Volume plus ticket. HVAC companies do many small jobs ($250) and periodic big ones ($7,000 to $15,000). A website that drives even a few extra replacement leads a month is large revenue.
+- Lead value is high. With Google Ads customer-acquisition costs in the hundreds, an owned website and strong GBP that generate organic leads are extremely valuable to the client.
+- Recurring maintenance plans add predictable revenue, and the website is the sign-up funnel.
 
-_(pending)_
+## 3. Student ROI framing
 
-## Leads needed per month for a meaningful outcome
+- At $3,000 setup plus $497 per month, the student's entire year costs less than the margin on a single system replacement the site books.
+- Pitch: "One extra system replacement from your site pays for us for a year, and the repair leads are on top."
+- HVAC owners are practical and ROI-driven. Frame everything in leads and jobs booked, not design.
 
-_(pending)_
+## 4. Caution
 
-## One-sentence ROI pitch the student can say to a prospect
+- This is a high-volume, lead-generation niche. Success is measured in phone calls and booked jobs, so the site must be built for click-to-call and fast quote requests, and GBP matters as much as the site.
+- Seasonality (summer AC, winter heat) drives demand spikes. The content and ad strategy should anticipate them.
 
-_(pending)_
+## Sources
 
+- reliableair.com (Atlanta AC repair range and typical job)
+- vitalair.com (diagnostic fee, flat-rate repair pricing)
+- hammockshvac.com (AC + gas furnace replacement $7,000 to $14,500)
+- acomforthvac.com (replacement average $7,508, range $5,005 to $12,513)
+- "$5,000 rule" repair-vs-replace guidance

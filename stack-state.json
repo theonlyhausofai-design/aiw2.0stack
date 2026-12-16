@@ -8,7 +8,7 @@
     "agency.brandLocked": true,
     "m1.profileLocked": true,
     "m2a.scoresLocked": true,
-    "m2b.researchComplete": false,
+    "m2b.researchComplete": true,
     "m2c.nicheDecided": false,
     "m2d.templateBuilt": false,
     "m3.offerLocked": false,
@@ -75,6 +75,12 @@
       "command": "/setup",
       "outcome": "reverify_failed",
       "note": "Re-ran connectivity tests after student attempted a network policy change. Same container as June 5 (.env.local and agency-brand.json persisted), so the old egress allowlist was still in effect. Anthropic and GitHub still HTTP 200. Apify and Vercel returned HTTP 403 'Host not in allowlist'; Supabase and AssemblyAI HTTP 403. credentialVerification unchanged. A network policy change only applies to a session started after it is saved. Student must save a Custom egress policy allowing api.apify.com, api.vercel.com, akbtkjakbjwnbtyddgnc.supabase.co (or *.supabase.co), and api.assemblyai.com, then start a fresh session and re-run /setup."
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "command": "/research",
+      "outcome": "complete_via_firecrawl",
+      "note": "Module 2B deep niche research completed for all 3 finalists (spas-med-day, dental-implants, hvac), 8 sub-task files each (24 total), filled from LIVE data. ENGINE: Firecrawl MCP research server used as a drop-in for Apify, because Apify's api.apify.com is still blocked by the container network policy and .env.local (Apify token) did not survive the container move. Firecrawl is an OAuth MCP connector, so it needed no .env.local and no Apify token. Data sources per niche: Firecrawl web search (pricing, agencies, copy), Firecrawl Maps businesses/search (GBP landscape + best-of-niche targets + feature_ids), Firecrawl Maps businesses/reviews (real verbatim customer voice), and firecrawl_scrape (one top-ranked site teardown per niche for copy/CRO). All files cite real sources. Note: this did NOT write logs/apify-runs.jsonl (no Apify actors ran); see logs/firecrawl-runs.jsonl instead. Review samples were from one Atlanta anchor business per niche; the files note that Marietta/Alpharetta and a second business can be added before locking a niche if the student wants a wider sample. m2b.researchComplete=true. Next: /pick-niche. Key cross-niche finding for the decision: HVAC scores highest on the raw matrix but has the most saturated agency field and the most marketing-fatigued buyer; spas and dental are better-matched first niches for a design-led founder who rates sales at 1."
     }
   ]
 }
