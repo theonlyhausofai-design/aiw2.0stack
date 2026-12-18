@@ -1,0 +1,18 @@
+{
+  "name": "Blue Divine Aesthetics",
+  "url": "https://bluedivine.com/",
+  "type": "med-spa",
+  "rating": 4.7,
+  "reviews": 350,
+  "colorScheme": "light",
+  "colors": { "primary": "#45C8F5", "secondary": "#FFF7EE", "accent": "#45C8F5", "background": "#FFFFFF", "textPrimary": "#1F2124", "link": "#45C8F5" },
+  "typography": { "families": { "primary": "Montserrat", "heading": "The Seasons (serif)" }, "sizes": { "h1": "67px", "h2": "32px", "h3": "47px", "body": "16px" } },
+  "components": { "buttonPrimary": { "background": "#45C8F5", "textColor": "#FFFFFF", "borderRadius": "100px", "shadow": "none" } },
+  "spacing": { "baseUnit": 4, "borderRadius": "3px" },
+  "personality": { "tone": "professional", "energy": "medium", "targetAudience": "general consumers" },
+  "brandingConfidence": 0.98,
+  "designSystem": { "framework": "custom (Elementor)" },
+  "note": "Focused Buckhead med spa (skin, laser, injectables). Clean modern design, elegant serif headings over Montserrat, bright cyan pill buttons on cream. VISIA skin analysis, membership (Join the club), named-team section ('how visits are assigned'), FAQ. Tighter and more focused than Balanced.",
+  "sectionOutline": ["Specials bar", "Hero: Blue Divine Aesthetics / a medical spa for skin, laser, and injectable visits", "What this medical spa includes (Skin / Body / Laser)", "The team, and how visits are assigned", "Featured services (Hydrafacial, Venus Bliss, Cosmelan Peel, Aerolase, CoolPeel, NeoGen facelift)", "Brands we work with", "Join the club (membership)", "Begin your skin transformation (CTA)", "VISIA skin analysis consult", "FAQ"],
+  "screenshot_file": "desktop.png"
+}

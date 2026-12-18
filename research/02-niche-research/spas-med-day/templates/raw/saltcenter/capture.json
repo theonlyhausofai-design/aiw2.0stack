@@ -1,0 +1,16 @@
+{
+  "name": "The Salt Center: Float & Wellness Spa",
+  "url": "https://thesaltcenter.com/",
+  "type": "day spa / wellness",
+  "rating": 4.9,
+  "reviews": 451,
+  "colorScheme": "light",
+  "colors": { "primary": "#FFDE59", "secondary": "#AEC4E2", "accent": "#FFDE59", "background": "#F3FAFC", "textPrimary": "#617CA3", "link": "#FFDE59" },
+  "typography": { "families": { "primary": "Pontano Sans", "heading": "Adonis (serif)" }, "sizes": { "h1": "63px", "h2": "27px", "body": "15px" } },
+  "components": { "buttonPrimary": { "background": "#FFDE59", "textColor": "#1E406F", "borderRadius": "300px", "shadow": "none" } },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "general consumers" },
+  "designSystem": { "framework": "Squarespace + BookingBee" },
+  "note": "The day-spa reference for the merged niche. Cheerful, soft palette (sunny yellow + powder blue on near-white) unlike the med-spa neutrals. Wellness-escape positioning: float therapy, dry salt room, massage, detox. Leads with relief/relaxation emotion, not medical results. Refer-a-friend ('Pass The Salt'), SMS capture, guest testimonials, pricing page. Confirms the day-spa voice: escape and occasion, warm and playful.",
+  "sectionOutline": ["Hero: Find your relief with nature's miracle mineral - SALT", "Services (Float Therapy, Dry Salt Room, Massage, Detox & Wellness)", "Your journey to well-being", "What our guests are saying (testimonials)", "Visit Us", "Pass The Salt - Refer Friends", "Follow @thesaltcenter", "You are invited / SMS signup"],
+  "screenshot_file": "desktop.png"
+}

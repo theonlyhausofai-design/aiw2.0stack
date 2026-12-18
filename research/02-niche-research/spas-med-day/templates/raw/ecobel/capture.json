@@ -1,0 +1,16 @@
+{
+  "name": "Ecobel Med Spa",
+  "url": "https://ecobelmedspa.com/",
+  "type": "med-spa",
+  "rating": 4.8,
+  "reviews": 446,
+  "colorScheme": "light",
+  "colors": { "primary": "#AFAD8F", "secondary": "#E7E1D1", "accent": "#9B9875", "background": "#FFFFFF", "textPrimary": "#000000", "link": "#9B9875" },
+  "typography": { "families": { "primary": "Montserrat", "heading": "Antic Didone (serif)" }, "sizes": { "h1": "45px", "h2": "44px", "body": "16px" } },
+  "components": { "buttonPrimary": { "background": "#E7E1D1", "textColor": "#FFFFFF", "borderRadius": "0px", "shadow": "none" } },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "general consumers" },
+  "designSystem": { "framework": "WordPress/Elementor + Boulevard booking" },
+  "note": "Classic, well-structured med-spa layout with the clearest conversion section order of the set. Muted sage/olive neutral palette, elegant Antic Didone serif headings over Montserrat, distinctive sharp 0px square buttons. 30+ years experience as the trust lead. Hits the full pattern: experience, categorized treatments, why-choose, membership, testimonials.",
+  "sectionOutline": ["Hero: Atlanta Medical Spa for Botox, Fillers, Laser & Skin Rejuvenation", "Over 30 Years of Experience", "Advanced treatments (Botox, Face & Body, Lasers, Wellness & Anti-Aging)", "Why Choose Ecobel", "Get Started (CTA)", "Membership", "Our Patients Love Ecobel (testimonials)", "Let's Get Social"],
+  "screenshot_file": "desktop.png"
+}

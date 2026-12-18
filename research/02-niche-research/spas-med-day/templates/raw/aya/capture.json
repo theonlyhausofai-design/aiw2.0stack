@@ -1,0 +1,16 @@
+{
+  "name": "AYA Medical Spa",
+  "url": "https://ayaskin.com/",
+  "type": "med-spa + skincare store",
+  "rating": 4.8,
+  "reviews": 219,
+  "colorScheme": "light",
+  "colors": { "primary": "#DECAB4", "secondary": "#F0EADE", "accent": "#108474", "background": "#FFFFFF", "textPrimary": "#252525", "link": "#108474" },
+  "typography": { "families": { "primary": "Saans (grotesk)", "heading": "Saans" } },
+  "components": { "buttonPrimary": { "background": "#DECAB4", "textColor": "#252525", "borderRadius": "100px" } },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "shoppers" },
+  "designSystem": { "framework": "Shopify (custom)" },
+  "note": "Polished modern multi-location brand (Atlanta + Dallas). Beige + cream with a teal-green accent, modern Saans grotesk, 100px pill buttons. BUT structure is retail-forward: leads with a skincare product store, treatments second. Strong social proof: 'Trusted by over 30,000 patients' + a wall of named testimonials. Tagline 'Soft skin, hard science.' Great visual polish; structure skews shop-first rather than consult-first.",
+  "sectionOutline": ["Hero slideshow: Your skin, your schedule / Up to 25% off", "Soft skin, hard science", "Treatments for transformation", "Product store (Nutrafol, EltaMD, Revision, Vivant)", "Trusted by over 30,000 patients", "Testimonial wall (named)", "Locations"],
+  "screenshot_file": "desktop.png"
+}

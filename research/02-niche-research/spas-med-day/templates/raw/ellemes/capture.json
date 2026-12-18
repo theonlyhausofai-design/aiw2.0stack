@@ -1,0 +1,53 @@
+{
+  "name": "ELLEMES Medical Spa",
+  "url": "https://ellemesmedspa.com/",
+  "type": "med-spa",
+  "rating": 4.9,
+  "reviews": 494,
+  "colorScheme": "light",
+  "colors": {
+    "primary": "#D5B5A6",
+    "secondary": "#A0BFDC",
+    "accent": "#D5B5A6",
+    "background": "#FFFFFF",
+    "textPrimary": "#2D2E32",
+    "link": "#D5B5A6"
+  },
+  "typography": {
+    "families": { "primary": "Helvetica", "heading": "Editors" },
+    "stacks": { "heading": ["Editors"], "body": ["Times New Roman"], "paragraph": ["Helvetica", "Arial", "sans-serif"] },
+    "sizes": { "h1": "75px", "h2": "62px", "h3": "31px", "body": "12px" }
+  },
+  "spacing": { "baseUnit": 4, "borderRadius": "0px" },
+  "components": {
+    "buttonPrimary": { "background": "#D5B5A6", "textColor": "#2D2E32", "borderColor": "#2D2E32", "borderRadius": "9px", "shadow": "none" },
+    "card": { "background": "#2D2E32", "textColor": "#FFFFFF", "borderRadius": "12px" }
+  },
+  "shadows": { "sm": "0px 1px 0px rgba(117,118,115,0.2)", "lg": "0px 8px 24px rgba(0,0,0,0.2)", "xl": "0px 0px 40px rgba(0,0,0,0.35)" },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "general consumers" },
+  "designSystem": { "framework": "custom" },
+  "logo": "https://ellemesmedspa.com/wp-content/plugins/ellemes-service-first-paint/assets/logo-d682dc5d1ec7.svg",
+  "socials": { "facebook": true, "instagram": true, "tiktok": true },
+  "links": { "pricing": true, "about": true, "contact": true, "blog": true, "careers": true },
+  "sectionOutline": [
+    "Hero: Atlanta's Premier Destination for Advanced Aesthetics & Wellness",
+    "Treatments tailored to your skin (Injectables, Lasers & Lights, Microneedling, Facials & Peels)",
+    "Skin concerns. Personalized care.",
+    "Holiday e-gift cards",
+    "Book now. Pay over time. (CareCredit, PatientFi financing)",
+    "Advanced treatments. Personalized care.",
+    "Our Approach",
+    "Real Patients. Real Results. (before/after)",
+    "Treat / Maintain / Plan",
+    "What to Expect",
+    "Trusted by Our Community",
+    "Hear What Our Patients Say (testimonials)",
+    "Meet Our Team (Lauren Siso Licensed Esthetician, Thao Nguyen Aesthetic Nurse Injector RN BSN, Christian Carter Licensed Esthetician, Anna Patient Care Coordinator)",
+    "Featured provider: Meet Lauren",
+    "Skin Care, Explained (blog)",
+    "Three Easy Ways to Book",
+    "Your first visit. Made simple.",
+    "Visit our medical spa in Sandy Springs (hours, arrival & parking)"
+  ],
+  "screenshot_file": "desktop.png"
+}

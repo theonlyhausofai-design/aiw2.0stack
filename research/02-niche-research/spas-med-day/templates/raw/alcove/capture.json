@@ -1,0 +1,17 @@
+{
+  "name": "ALCOVE Aesthetics",
+  "url": "https://www.thealcoveaesthetics.com/",
+  "type": "med-spa (luxury)",
+  "rating": 5.0,
+  "reviews": 318,
+  "colorScheme": "light",
+  "colors": { "primary": "#E3DED2", "secondary": "#5C5148", "accent": "#9A3B2E", "background": "#F5F2ED", "textPrimary": "#8A817A", "link": "#9A3B2E" },
+  "typography": { "families": { "primary": "Nm (sans)", "heading": "The Seasons (serif display)" } },
+  "components": { "buttonPrimary": { "background": "#5C5148", "textColor": "#FFFFFF", "borderRadius": "30px", "shadow": "none" }, "buttonSecondary": { "background": "transparent", "textColor": "#5C5148", "borderColor": "#5C5148", "borderRadius": "50px" } },
+  "spacing": { "baseUnit": 4, "borderRadius": "4px" },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "general consumers", "priceRange": "$$$" },
+  "designSystem": { "framework": "Shopify + Boulevard booking" },
+  "note": "Most premium/boutique aesthetic of the set. Warm neutral palette (beige, brown, terracotta accent) on cream, elegant serif display, soft 30px rounded buttons. Luxury, calm, editorial feel. Uses Boulevard for booking with arrival instructions and cancellation policy surfaced. Image-and-booking-driven, light on text. Strong visual DNA candidate for a high-end spa template.",
+  "sectionOutline": ["Hero: ALCOVE AESTHETICS", "Expertise You Can Trust", "Expertise from the first visit", "(Boulevard-powered services + booking, image-led)", "Newsletter"],
+  "screenshot_file": "desktop.png"
+}

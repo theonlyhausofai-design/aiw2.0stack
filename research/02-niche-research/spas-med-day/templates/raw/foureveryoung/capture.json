@@ -1,0 +1,17 @@
+{
+  "name": "4Ever Young Atlanta Midtown",
+  "url": "https://4everyoungantiaging.com/atlanta-midtown/",
+  "type": "med-spa + wellness (national franchise)",
+  "rating": 5.0,
+  "reviews": 1506,
+  "colorScheme": "light",
+  "colors": { "primary": "#9BCA47", "secondary": "#D2EDA6", "accent": "#74973D", "background": "#F7F7F7", "textPrimary": "#222222", "link": "#74973D" },
+  "typography": { "families": { "primary": "Outfit", "heading": "Poppins" }, "sizes": { "h1": "76px", "h2": "76px", "body": "14px" } },
+  "components": { "card": { "background": "#FFFFFF", "borderRadius": "20px", "shadow": "0px 6px 24px rgba(0,0,0,0.05)" }, "buttonPrimary": { "background": "#618C00", "textColor": "#FFFFFF", "borderRadius": "32px asymmetric (top-right square)" } },
+  "spacing": { "baseUnit": 4, "borderRadius": "14px" },
+  "personality": { "tone": "professional", "energy": "medium", "targetAudience": "general consumers" },
+  "designSystem": { "framework": "WordPress custom theme" },
+  "note": "National franchise med-spa/wellness location page. Green health palette (lime + olive), Poppins/Outfit, soft rounded cards, distinctive asymmetric button radius. Positioning is anti-aging + HRT/TRT/weight loss (wellness clinic more than beauty spa). Membership 'that pays you back'. Highest review volume in the set (1506) but design DNA skews health/wellness green rather than beauty-spa. Useful as a franchise comparison, not the top aesthetic pick.",
+  "sectionOutline": ["Hero: Hormone Replacement Therapy", "A Membership That Pays You Back", "Welcome to 4Ever Young", "Services (Botox, Dysport, HRT, TRT, weight loss, facials)", "What Patients Say", "Look Your Best / Feel Your Best", "Why Choose 4Ever Young", "Latest Blogs", "Instagram feed", "10% off CTA"],
+  "screenshot_file": "desktop.png"
+}

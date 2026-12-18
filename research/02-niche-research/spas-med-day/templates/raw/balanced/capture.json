@@ -1,0 +1,17 @@
+{
+  "name": "Balanced Aesthetics + Wellness",
+  "url": "https://balancedaestheticsmedspa.com/",
+  "type": "med-spa + wellness",
+  "rating": 5.0,
+  "reviews": 580,
+  "colorScheme": "light",
+  "colors": { "primary": "#CA9A2D", "secondary": "#718277", "accent": "#837164", "background": "#FFFFFF", "textPrimary": "#2B2521", "link": "#837164" },
+  "typography": { "families": { "primary": "Open Sans", "heading": "DM Sans" }, "sizes": { "h1": "54px", "h2": "48px", "h4": "20px", "body": "15px" } },
+  "components": { "buttonPrimary": { "background": "#837164", "textColor": "#FFFFFF", "borderRadius": "50px", "shadow": "none" }, "card": { "background": "#4D5D57", "textColor": "#FFFFFF", "borderRadius": "8px", "shadow": "0px 2px 14px rgba(0,0,0,0.18)" } },
+  "spacing": { "baseUnit": 4, "borderRadius": "4px" },
+  "personality": { "tone": "professional", "energy": "low", "targetAudience": "general consumers" },
+  "designSystem": { "framework": "custom" },
+  "note": "Physician-supervised, transparent pricing, membership-heavy (multiple aesthetics + regenerative tiers), very service-dense (injectables, laser, microneedling, facials, peels, body contouring, HRT/TRT, peptides, weight loss, men's + women's wellness), telehealth, FAQ section. Pill (50px) buttons, gold + sage + taupe palette. Reads more as a broad wellness clinic than a focused aesthetic med spa.",
+  "sectionOutline": ["Hero: Personalized Health and Aesthetics for Lifelong Vitality", "Targeted treatments that work", "Atlanta's Premiere Aesthetics & Wellness Clinic", "Commitment to personalized care", "Our Memberships (aesthetics + regenerative tiers)", "Peptide Therapy", "Weight Loss Programs", "Laser Therapy", "Hormone Replacement", "Telehealth where we serve", "FAQs", "YouTube channel", "Begin your Balanced journey (CTA)", "Disclaimer"],
+  "screenshot_file": "desktop.png"
+}
