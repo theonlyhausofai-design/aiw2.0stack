@@ -1,0 +1,255 @@
+{
+  "$schemaVersion": 2,
+  "name": "The Website Dept",
+  "domain": "__REQUIRED__AGENCY_DOMAIN__",
+  "youtube_channel": null,
+  "founder": {
+    "name": "Juanika Freeman",
+    "first_name": "Juanika",
+    "title": "Founder, The Website Dept",
+    "portrait_path": "assets/founder-portrait.jpg",
+    "portrait_caption": "Juanika Freeman, founder of The Website Dept, Atlanta",
+    "signature_path": null
+  },
+  "owner_pronoun_subj": "they",
+  "niche": {
+    "noun": "med spa",
+    "noun_title": "Med Spa",
+    "verb": "book consults",
+    "end_customer": "patient"
+  },
+  "intro": {
+    "value_props": [
+      {
+        "strong": "3 days",
+        "tail": "from kickoff to a live site"
+      },
+      {
+        "strong": "$497/mo",
+        "tail": "flat, with no $2,000-a-month retainer"
+      },
+      {
+        "strong": "AI booking built in",
+        "tail": "consults captured and booked around the clock, not bolted on later"
+      }
+    ],
+    "promise": "A real website and presence that books consults, run by a named person who answers the phone.",
+    "promise_strong": "You get the result a $2,000-a-month agency sells, at a fraction of the price."
+  },
+  "reviews": [
+    {
+      "name": "__REQUIRED__REVIEWER_1_NAME__",
+      "platform": "google",
+      "rating": 5.0,
+      "avatar_path": "assets/review-avatars/1.webp",
+      "text": "__REQUIRED__REVIEW_1_TEXT__"
+    },
+    {
+      "name": "__REQUIRED__REVIEWER_2_NAME__",
+      "platform": "facebook",
+      "rating": 5.0,
+      "avatar_path": "assets/review-avatars/2.webp",
+      "text": "__REQUIRED__REVIEW_2_TEXT__"
+    },
+    {
+      "name": "__REQUIRED__REVIEWER_3_NAME__",
+      "platform": "google",
+      "rating": 5.0,
+      "avatar_path": "assets/review-avatars/3.webp",
+      "text": "__REQUIRED__REVIEW_3_TEXT__"
+    }
+  ],
+  "review_total_count": 0,
+  "review_platforms_label": "Google + Facebook",
+  "client_builds": [
+    {
+      "name": "The Well VB",
+      "url": "__REQUIRED__WELLVB_LIVE_URL__",
+      "screenshot_path": "assets/client-builds/1.webp",
+      "owner_quote": "__REQUIRED__WELLVB_OWNER_QUOTE__",
+      "owner_name": "__REQUIRED__WELLVB_OWNER_NAME__"
+    },
+    {
+      "name": "Sylvia Mollie",
+      "url": "__REQUIRED__SYLVIAMOLLIE_LIVE_URL__",
+      "screenshot_path": "assets/client-builds/2.webp",
+      "owner_quote": "__REQUIRED__SYLVIAMOLLIE_OWNER_QUOTE__",
+      "owner_name": "__REQUIRED__SYLVIAMOLLIE_OWNER_NAME__"
+    }
+  ],
+  "case_studies": [
+    {
+      "slug": "1",
+      "owner_name": "__REQUIRED__CASE_STUDY_1_OWNER__",
+      "video_path": "assets/case-studies/1.mp4",
+      "poster_path": null
+    }
+  ],
+  "proof": {
+    "stat": "__REQUIRED__PROOF_STAT__",
+    "stat_subtitle": "__REQUIRED__PROOF_STAT_SUBTITLE__",
+    "intro_paragraph": "__REQUIRED__PROOF_INTRO_PARAGRAPH__",
+    "video_url": null,
+    "video_path": "assets/proof-video.mp4",
+    "video_thumbnail_url": "__REQUIRED__PROOF_VIDEO_THUMBNAIL_URL__",
+    "video_title": "__REQUIRED__PROOF_VIDEO_TITLE__",
+    "video_caption": "Watch the story"
+  },
+  "three_reasons": [
+    {
+      "title": "Local and named, not a call center",
+      "body": "You work with one person in Atlanta who answers the phone, not a national platform or a ticket queue."
+    },
+    {
+      "title": "A site built to book consults",
+      "body": "Every page is built around one job: turning a nervous first-timer into a booked consult with your provider, on her phone."
+    },
+    {
+      "title": "AI booking most designers can't build",
+      "body": "The Jobs Booked System captures and books consults day and night, so missed calls and slow follow-up stop costing you patients."
+    }
+  ],
+  "winning_formula": {
+    "outcome_line": "More of the right patients find you, trust you, and book a consult.",
+    "traffic": {
+      "feature_card": {
+        "title": "Get found by patients searching nearby",
+        "tag": "SEO",
+        "meta": "Local search and the map pack",
+        "bullets": [
+          "Built to rank for 'med spa near me' and your core treatments",
+          "A review workflow that keeps new 5-star reviews coming",
+          "Pages for each treatment and each area you serve"
+        ],
+        "stat_num": "Local pack",
+        "stat_text": "where spa buyers actually look",
+        "cta_label": "See how it works",
+        "cta_anchor": "#hero"
+      },
+      "audit_heading": "What we check before we build",
+      "audit_bullets": [
+        "Are you showing up for your core treatments nearby",
+        "Is your Google profile complete and getting fresh reviews",
+        "Does the current site load fast on a phone",
+        "Is there a clear path to book a consult",
+        "Are missed calls and slow follow-up leaking patients"
+      ]
+    },
+    "trust": {
+      "cards": [
+        {
+          "title": "Look like the safest choice in town",
+          "tag": "TRUST",
+          "meta": "Trust signals that calm a nervous first-timer",
+          "bullets": [
+            "Named providers with real credentials, front and center",
+            "Real patient results and verbatim reviews",
+            "Honest pricing and a no-pressure consult promise"
+          ],
+          "stat_num": "Named provider",
+          "stat_text": "the single biggest trust driver in this niche",
+          "cta_label": "See the trust stack",
+          "cta_anchor": "#hero",
+          "ai_highlight": false
+        }
+      ]
+    },
+    "conversion": {
+      "cards": [
+        {
+          "title": "Turn visits into booked consults",
+          "tag": "CONVERT",
+          "meta": "Consult-first conversion plus AI booking",
+          "bullets": [
+            "One clear action on every screen: book a free consult",
+            "A short form and tap-to-call, always in reach on mobile",
+            "AI booking that captures and schedules around the clock"
+          ],
+          "stat_num": "1 consult/mo",
+          "stat_text": "one new injectables patient a month covers the cost many times over",
+          "cta_label": "See the booking flow",
+          "cta_anchor": "#hero",
+          "ai_highlight": true
+        }
+      ]
+    }
+  },
+  "ai_infrastructure": {
+    "stack_name": "The Jobs Booked System",
+    "platforms": [
+      "AI voice and chat intake",
+      "Automated booking and follow-up"
+    ],
+    "details_html": "<p>The Jobs Booked System captures every enquiry, answers common questions, and books the consult, so a missed call or a slow reply stops costing you a patient. It runs alongside your site day and night.</p>"
+  },
+  "timeline": {
+    "headline": "Live in about 3 days, not 3 months",
+    "days_to_live": 3,
+    "steps": [
+      {
+        "day": 1,
+        "title": "Kickoff and content",
+        "details": "A short call to capture your providers, treatments, photos, and voice. We gather what we need and start the build the same day."
+      },
+      {
+        "day": 2,
+        "title": "Build and review",
+        "details": "We build your consult-first site and the booking flow, then send it to you for one round of changes."
+      },
+      {
+        "day": 3,
+        "title": "Launch",
+        "details": "We go live, connect your booking and tracking, and hand over a site that is already working for you."
+      }
+    ]
+  },
+  "guarantee": {
+    "headline": "__REQUIRED__GUARANTEE_HEADLINE__",
+    "details_html": "__REQUIRED__GUARANTEE_DETAILS_HTML__",
+    "seal_path": "assets/guarantee-seal.png"
+  },
+  "pricing": {
+    "model": "Setup fee plus flat monthly care and booking",
+    "currency": "USD",
+    "setup_fee_price_display": "$3,000",
+    "setup_fee_standard_display": "$3,000",
+    "one_time_offer_price_display": "$3,000",
+    "monthly_fee_price_display": "$497/mo",
+    "stacked_value_total_display": "__REQUIRED__STACKED_VALUE_TOTAL__",
+    "value_stack": [
+      {
+        "name": "Consult-first website build (design, copy, build, launch)",
+        "msrp": "__REQUIRED__VALUE_STACK_LINE_1_MSRP__"
+      },
+      {
+        "name": "The Jobs Booked System (AI intake and automated booking)",
+        "msrp": "__REQUIRED__VALUE_STACK_LINE_2_MSRP__"
+      },
+      {
+        "name": "Review generation workflow",
+        "msrp": "__REQUIRED__VALUE_STACK_LINE_3_MSRP__"
+      },
+      {
+        "name": "Local SEO setup (treatment and area pages, map pack)",
+        "msrp": "__REQUIRED__VALUE_STACK_LINE_4_MSRP__"
+      },
+      {
+        "name": "Hosting, care, and monthly updates",
+        "msrp": "__REQUIRED__VALUE_STACK_LINE_5_MSRP__"
+      }
+    ],
+    "roi_defaults": {
+      "leads_per_month": "1",
+      "ticket_size_display": "$1,500",
+      "lift_display": "2x"
+    }
+  },
+  "palette": {
+    "primary": "__REQUIRED__PALETTE_PRIMARY_HEX__",
+    "primary_deep": "__REQUIRED__PALETTE_PRIMARY_DEEP_HEX__",
+    "accent": "__REQUIRED__PALETTE_ACCENT_HEX__"
+  },
+  "sop_password": "__REQUIRED__YOUR_SOP_PASSWORD__",
+  "blueprint_pdf_path": null,
+  "blueprint_pdf_title": "__REQUIRED__BLUEPRINT_DOC_TITLE__"
+}
