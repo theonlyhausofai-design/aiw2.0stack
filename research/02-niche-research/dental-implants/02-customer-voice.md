@@ -49,6 +49,30 @@ High ticket plus fear equals deep suspicion of being overtreated. The practice t
 5. Offer an easy, urgent path in. Same-day and emergency booking visible, because many enter in pain.
 6. Lean on the "like family," referral-heavy culture. Reviews and referrals are the growth engine.
 
+## Widened sample: full-arch specialist, suburban (Nuvia Dental Implant Center, Marietta)
+
+Added 2026-12-18 to cover the full-arch, same-day implant decision specifically, and the Cobb County suburbs. Sample: 10 newest reviews for Nuvia Dental Implant Center, Marietta (4.9 overall, 3,320 reviews; feature_id 0x88f513ef9da1499b:0x21b2c70b68e44e84). Sample average: 5.0. Note: many of the newest reviews are short ("great service") or star-only, so the signal comes from the few written at length. The volume itself is a finding: a single-service full-arch center pulled 3,320 reviews, roughly six times the general-practice anchor, because the review ask is the whole growth engine for this model.
+
+My first anchor (Dr. Brett Langston) is a general restorative practice where implants are one service among many. Nuvia is the opposite end: a dedicated same-day full-arch implant center. That is the exact end-customer moment the student's website has to win, the patient deciding whether to spend $20k to $30k to replace a full set of teeth in one day.
+
+What the full-arch patient says:
+
+- The decision is framed as money and trust, in their own words. "Making a decision about dental implants is a significant and personal investment, and I truly appreciated their straightforward approach ... a team that values integrity." The size of the spend raises the bar on honesty, exactly as the "saved me 7k" review did at the general practice. Transparency is the number-one driver on both anchors.
+- "Honest" shows up unprompted and repeatedly. "Great service, honest. Highly recommend." On a five-figure elective purchase, the word patients reach for is not "skilled" or "modern," it is "honest."
+- Being walked through the process lowers the fear. "Staff was excellent, explained the process, great team." The consultation is where this is won or lost, not the surgery.
+- The energy of the room matters even here. "The energy there is very comfortable and professional." Same reassurance need as the anxious general-dentistry patient, just at a higher stake.
+
+## What the widened sample confirms for the website
+
+The two dental anchors agree on the core and differ on the stakes.
+
+Agreed core (true for both): honesty and anti-upsell are the deciding trust signal, fear reduction comes before credentials, and the outcome sold is confidence and a restored smile, not the procedure.
+
+What full-arch adds:
+- The money is explicit and large, so the site must treat the price conversation as a trust moment, not hide it. Financing, transparent consultation, and a clear "here is exactly what you pay and what you get" beat a "call for pricing" wall.
+- Same-day / "new teeth in one day" is the headline outcome for this model and should be stated plainly, because it is the reason this patient chose a specialist over their general dentist.
+- Review volume is the growth engine. A full-arch site should make the post-treatment review ask and the display of hundreds of reviews central, not decorative. The 3,320-review count is itself the proof the next patient is looking for.
+
 ## Method note
 
-Pulled live via the Firecrawl Maps reviews capability (feature_id 0x88f507b20f6d5cd9:0xfe36f160b358da0f). The full run can widen the sample to a full-arch-only practice (e.g. ClearChoice) and to Marietta and Alpharetta before `/pick-niche`.
+Pulled live via the Firecrawl Maps reviews capability. General-practice anchor: Dr. Brett Langston, Brookhaven (feature_id 0x88f507b20f6d5cd9:0xfe36f160b358da0f). Full-arch / suburban anchor: Nuvia Dental Implant Center, Marietta (feature_id 0x88f513ef9da1499b:0x21b2c70b68e44e84), added in the widened pass. Two anchors, 20 reviews, both the general-restorative and the dedicated full-arch model, and both the inner metro and the Cobb suburbs now represented. Consistent cross-anchor signal: on a high-ticket, fearful decision, visible honesty beats every other trust lever.

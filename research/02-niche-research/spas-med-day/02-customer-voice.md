@@ -33,6 +33,36 @@ Recurring themes, with verbatim phrases:
 5. Make the first contact feel warm and low-pressure. The fear is being judged or upsold.
 6. Signal fair, transparent pricing without racing to the bottom. "Reasonable for the quality" is the sweet spot.
 
+## Widened sample: day spa, suburban (Woodhouse Spa, Avalon, Alpharetta)
+
+Added 2026-12-18 to cover the "day spa" side of the merged niche and the northern suburbs. Sample: 10 newest reviews for Woodhouse Spa - Avalon (4.7 overall, 575 reviews; feature_id 0x88f575840d1ccca5:0xc9930b3f90ac599). Sample average in this pull: 4.2 (seven 5-star, one 4-star, one 2-star, one 1-star). The lower sample average is the useful part: it exposes the failure mode that day-spa customers punish.
+
+The day-spa customer is not buying a medical result. They are buying an escape and a gift. The voice is different from the med-spa patient above, and the website decisions change with it.
+
+What they say when they are happy:
+
+- The therapist by name, again. "Amazing massage by Christianna. She understood muscles and trigger points." "Richard did a great job." "Jasmine is so sweet." "Special thanks to Jasmine and Llolit for their warm hospitality." Loyalty attaches to the person who did the work, not the brand. Same pattern as the med spa.
+- The space as a place to unplug. "The relaxation room is a great place to unplug and prepare for a wonderful massage." "Beautiful place." "Very pleased with ambiance." The room itself is part of what they paid for.
+- Occasions and gifts. Couples massages, anniversaries, "my mother and I visited for the first time." Day-spa visits are tied to events and relationships, not a monthly maintenance habit.
+
+What they say when they are unhappy (this is the sharp part):
+
+- The front desk, not the treatment. "The front staff are very consistently rude ... visibly anxious, rushing, and condescending in tone. Eye rolls and sarcastic tones are a normal part of their service." This mirrors the med-spa low-star review exactly: the treatment was fine, the greeting killed the brand.
+- Late-arrival policy handled coldly. A couple ran 8 minutes late to a $300 anniversary couples massage; staff "made sarcastic remarks and laughed about us being late ... we left feeling uncomfortable, embarrassed, and disappointed." The policy was not the problem. The tone was. "Those policies should be communicated professionally."
+- Uneven delivery between therapists. "My massage was great but my wife's was sub par." When two people book together, one bad therapist sinks the whole visit.
+
+## What the widened sample adds for the website
+
+The med-spa and day-spa customers share one thing and split on the rest.
+
+Shared: both choose a person, not a clinic. Provider and therapist bios, by name and face, are non-negotiable on the site for either side of the niche.
+
+Split:
+- Med spa sells a result ("feel like myself again"). Day spa sells an escape and an occasion. A merged-niche site has to carry both: outcome-led copy for injectables, mood-and-moment copy for spa days, couples, and gifting.
+- The day-spa site must sell the room. Photography of the relaxation space, not just treatment rooms, is a buying signal here in a way it is not for a med spa.
+- Gift cards and couples/occasion booking need to be obvious. This is day-spa revenue the med-spa flow ignores.
+- The late-arrival and cancellation policy is a brand risk, not fine print. Both low-star reviews in the whole spas sample trace back to front-of-house tone. The site should state policies warmly and set arrival expectations up front, so the desk is never the one delivering bad news cold.
+
 ## Method note
 
-Pulled live via the Firecrawl Maps reviews capability (feature_id 0x80c8d1cda1fbf0d9:0xf9befb65bf3926a0). The full run will widen the sample across Marietta and Alpharetta spas and across day-spa (non-injectable) businesses before `/pick-niche`.
+Pulled live via the Firecrawl Maps reviews capability. Med-spa anchor: Skin Social Medical Spa, Sandy Springs (feature_id 0x80c8d1cda1fbf0d9:0xf9befb65bf3926a0). Day-spa / suburban anchor: Woodhouse Spa - Avalon, Alpharetta (feature_id 0x88f575840d1ccca5:0xc9930b3f90ac599), added in the widened pass. Two anchors, 20 reviews total, both sides of the merged niche and both the city core and the northern suburbs now represented. The one consistent cross-anchor signal: front-desk tone is where this niche wins or loses the customer, independent of treatment quality.
