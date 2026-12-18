@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "module": "m2c_niche_decided",
+  "module": "m2d_template_built",
   "niche": "spas-med-day",
   "studentName": "Juanika Freeman",
   "gates": {
@@ -10,7 +10,7 @@
     "m2a.scoresLocked": true,
     "m2b.researchComplete": true,
     "m2c.nicheDecided": true,
-    "m2d.templateBuilt": false,
+    "m2d.templateBuilt": true,
     "m3.offerLocked": false,
     "m4.factoryStructureLoaded": false,
     "m5.factoryBriefLocked": false,
@@ -20,7 +20,7 @@
     "m7.engineBriefLocked": false,
     "engine.deployed": false,
     "engine.contextPasted": false,
-    "factory.generated": false
+    "factory.generated": true
   },
   "credentials": {
     "anthropic": true,
@@ -93,6 +93,18 @@
       "command": "/pick-niche",
       "outcome": "niche_locked",
       "note": "Student committed to Spas (med + day), slug spas-med-day. Reviewed all three syntheses. Reasons: best fit for her 5-of-5 design/trust skill, real adjacent proof (The Well VB wellness spa) + warm network of med spa owners, and economics ($800-$2,800+/yr per injectables patient) that justify her $3k setup + $497/mo fee. Dropped dental (bigger ticket but higher trust bar, slower sale) and HVAC (best raw market but hardest entry, paid-ads-driven, her weakest area). This RESOLVES the discovery integrity flag: her provisional HVAC lean was aspirational with no clients; spas is her true beachhead with real proof, so agency niche copy should move from HVAC to spas. Wrote research/02-niche-decision.md (final-pick format incl. ROI math and a qualified-not-vetted prospect candidate list). Must-carry into build/offer: bundle a review-generation workflow (review volume is the moat, top spas 400-765 reviews), target Marietta/Alpharetta over saturated Atlanta core, bake in medical/ad compliance, and put named+photographed providers front and center. set niche=spas-med-day, m2c.nicheDecided=true. Generated research/02-niche-research/spas-med-day/08-starter-template.md (sub-task 8 design brief). Next: /craft-offer. SEPARATE LIVE THREAD: student also has a real warm inbound client (industry TBD until a scoping call); gave her a text reply, a discovery-call script, and a reusable proposal-template.md at repo root."
+    },
+    {
+      "ts": "2026-12-18T08:11:27.943472+00:00",
+      "command": "/build-niche-template",
+      "outcome": "Module 2D complete: spas-med-day template built from ELLEMES winner; all 4 hard gates passed; route registered; m2d.templateBuilt + factory.generated = true."
     }
-  ]
+  ],
+  "nicheTemplate": {
+    "slug": "spas-med-day",
+    "version": 1,
+    "winner": "ellemes",
+    "path": "website-factory/templates/spas-med-day",
+    "builtAt": "2026-12-18T08:11:27.943472+00:00"
+  }
 }

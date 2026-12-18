@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": 1,
+  "sectionNames": {
+    "hero": "Hero",
+    "treatments-grid": "Treatments",
+    "before-after-gallery": "Real Results",
+    "provider-grid": "Your Team",
+    "what-to-expect": "Your First Visit",
+    "reviews-wall": "Patient Reviews",
+    "consult-booking": "Book a Consult"
+  },
+  "navLabels": {
+    "treatments": "Treatments",
+    "results": "Real Results",
+    "about": "About",
+    "membership": "Membership",
+    "contact": "Book a Consult"
+  },
+  "ctaVerbs": [
+    "Book",
+    "Schedule",
+    "Start",
+    "Reserve",
+    "Meet"
+  ],
+  "audienceNouns": {
+    "endCustomer": "patient",
+    "endCustomerPlural": "patients",
+    "endCustomerPossessive": "patient's"
+  }
+}

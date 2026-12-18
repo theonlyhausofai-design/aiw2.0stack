@@ -1,0 +1,54 @@
+{
+  "niche_slug": "spas-med-day",
+  "extractedAt": "2026-12-18T07:51:51.431024+00:00",
+  "winner": "ellemes",
+  "componentSources": {
+    "heroFrom": "ellemes",
+    "sectionOrderFrom": "ellemes",
+    "typographyFrom": "ellemes",
+    "colorSystemFrom": "ellemes",
+    "trustStackFrom": "ellemes",
+    "ctaFrom": "ellemes",
+    "navigationFrom": "ellemes",
+    "formPatternFrom": "ellemes",
+    "mobilePatternFrom": "ellemes",
+    "shapeMotif": "rounded"
+  },
+  "palette": {
+    "primary": "#2d2e32",
+    "primary_dark": "#212225",
+    "primary_slate": "#36373c",
+    "accent": "#d5b5a6",
+    "accent_light": "#ffd9c7",
+    "accent_dark": "#aa9084",
+    "neutral": "#b8ada3",
+    "neutral_dim": "#6e645c",
+    "silver": "#e7ded7",
+    "ink": "#2d2e32",
+    "secondary": "#a0bfdc",
+    "background": "#ffffff",
+    "surface": "#faf6f3"
+  },
+  "typography": {
+    "heading": "Fraunces",
+    "body": "Inter",
+    "headingFontUrl": "Fraunces:wght@400;500;600;700;800",
+    "bodyFontUrl": "Inter:wght@400;500;600;700"
+  },
+  "motion": {
+    "preset": "restrained",
+    "stagger_ms": 90,
+    "duration_ms": 600
+  },
+  "theme_mode": "light",
+  "shape_motif": "rounded",
+  "sources": {
+    "raw_dir": "research/02-niche-research/spas-med-day/templates/raw",
+    "color_dir": "research/02-niche-research/spas-med-day/templates/raw/ellemes",
+    "typo_dir": "research/02-niche-research/spas-med-day/templates/raw/ellemes",
+    "pick": "research/02-niche-research/spas-med-day/templates/pick.json"
+  },
+  "paletteNote": "Corrected to ELLEMES true DNA: charcoal #2D2E32 ink, rose #D5B5A6 accent, soft-blue #A0BFDC secondary, warm cream/greige neutrals. Heuristic defaults (cool slate) replaced.",
+  "meta_title": "Medical Spa & Day Spa | Book a Free Consult",
+  "meta_description": "Advanced aesthetics and wellness with a licensed provider. Book a no-pressure consult, see real patient results, and get a personalized plan for your skin."
+}

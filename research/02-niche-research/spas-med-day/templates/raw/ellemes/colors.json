@@ -1,0 +1,8 @@
+{
+  "colors": [
+    { "color": "#2D2E32", "role": "textPrimary/ink", "weight": 40 },
+    { "color": "#FFFFFF", "role": "background", "weight": 35 },
+    { "color": "#A0BFDC", "role": "secondary", "weight": 13 },
+    { "color": "#D5B5A6", "role": "primary/accent", "weight": 12 }
+  ]
+}

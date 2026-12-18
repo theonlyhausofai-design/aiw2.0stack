@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": 1,
+  "stepCount": 4,
+  "sectionHeading": "Your first visit, made simple",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Book a free consult",
+      "description": "Pick a time that suits you. No commitment, no pressure."
+    },
+    {
+      "n": 2,
+      "title": "Meet your provider",
+      "description": "Sit down with the licensed provider who would treat you and talk through your goals."
+    },
+    {
+      "n": 3,
+      "title": "Get an honest plan",
+      "description": "You leave with a clear plan and real pricing, whether or not you book treatment."
+    },
+    {
+      "n": 4,
+      "title": "Start when you are ready",
+      "description": "Begin at your own pace, with financing available if you want to spread the cost."
+    }
+  ]
+}

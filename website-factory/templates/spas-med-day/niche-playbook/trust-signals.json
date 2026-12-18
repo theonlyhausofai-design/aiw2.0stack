@@ -1,0 +1,64 @@
+{
+  "$schemaVersion": 1,
+  "trustStripCount": 4,
+  "placements": [
+    "hero",
+    "trust-strip-only",
+    "reviews",
+    "about-page"
+  ],
+  "badges": [
+    {
+      "id": "licensed-provider",
+      "name": "Licensed provider",
+      "matchKeywords": [
+        "licensed",
+        "rn",
+        "np",
+        "aesthetic nurse",
+        "esthetician",
+        "md"
+      ],
+      "filename": "licensed-provider.svg"
+    },
+    {
+      "id": "board-certified",
+      "name": "Board-certified oversight",
+      "matchKeywords": [
+        "board certified",
+        "physician",
+        "medical director"
+      ],
+      "filename": "board-certified.svg"
+    },
+    {
+      "id": "carecredit",
+      "name": "CareCredit financing",
+      "matchKeywords": [
+        "carecredit",
+        "care credit"
+      ],
+      "filename": "carecredit.svg"
+    },
+    {
+      "id": "patientfi",
+      "name": "PatientFi financing",
+      "matchKeywords": [
+        "patientfi",
+        "cherry",
+        "financing"
+      ],
+      "filename": "patientfi.svg"
+    },
+    {
+      "id": "google-reviews",
+      "name": "Google reviews",
+      "matchKeywords": [
+        "google",
+        "5 star",
+        "reviews"
+      ],
+      "filename": "google-reviews.svg"
+    }
+  ]
+}

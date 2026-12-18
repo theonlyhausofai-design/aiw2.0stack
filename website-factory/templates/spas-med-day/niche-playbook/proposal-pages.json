@@ -1,0 +1,100 @@
+{
+  "$schemaVersion": 1,
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "url": "/",
+      "tier": "core",
+      "sections": [
+        "hero",
+        "trust-strip",
+        "treatments-grid",
+        "honesty-promise-band",
+        "before-after-gallery",
+        "provider-grid",
+        "featured-provider",
+        "what-to-expect",
+        "reviews-wall",
+        "financing-band",
+        "membership-giftcards",
+        "consult-booking",
+        "location"
+      ]
+    },
+    {
+      "id": "treatments",
+      "title": "Treatments",
+      "url": "/treatments",
+      "tier": "core",
+      "sections": [
+        "page-hero",
+        "treatments-grid",
+        "honesty-promise-band",
+        "what-to-expect",
+        "consult-booking"
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Real Results",
+      "url": "/results",
+      "tier": "core",
+      "sections": [
+        "page-hero",
+        "before-after-gallery",
+        "reviews-wall",
+        "consult-booking"
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "url": "/about",
+      "tier": "core",
+      "sections": [
+        "page-hero",
+        "honesty-promise-band",
+        "provider-grid",
+        "featured-provider",
+        "reviews-wall",
+        "consult-booking"
+      ]
+    },
+    {
+      "id": "membership",
+      "title": "Membership & Gift Cards",
+      "url": "/membership",
+      "tier": "core",
+      "sections": [
+        "page-hero",
+        "membership-giftcards",
+        "financing-band",
+        "faq",
+        "consult-booking"
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Book a Consult",
+      "url": "/contact",
+      "tier": "core",
+      "sections": [
+        "page-hero",
+        "consult-booking",
+        "what-to-expect",
+        "location"
+      ]
+    }
+  ],
+  "perServicePageTemplate": {
+    "sections": [
+      "page-hero",
+      "treatments-grid",
+      "what-to-expect",
+      "reviews-wall",
+      "consult-booking"
+    ]
+  },
+  "aliasPages": []
+}

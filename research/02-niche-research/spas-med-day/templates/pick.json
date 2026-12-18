@@ -1,0 +1,28 @@
+{
+  "niche_slug": "spas-med-day",
+  "pickedAt": "2026-12-18",
+  "decisionBy": "Juanika Freeman",
+  "mode": "winner",
+  "winner": "ellemes",
+  "winnerName": "ELLEMES Medical Spa",
+  "winnerUrl": "https://www.ellemesmedspa.com",
+  "winnerScore": 95,
+  "components": {
+    "heroFrom": "ellemes",
+    "sectionOrderFrom": "ellemes",
+    "typographyFrom": "ellemes",
+    "colorSystemFrom": "ellemes",
+    "trustStackFrom": "ellemes",
+    "ctaFrom": "ellemes",
+    "navigationFrom": "ellemes",
+    "formPatternFrom": "ellemes",
+    "mobilePatternFrom": "ellemes",
+    "shapeMotif": "rounded"
+  },
+  "studentNotes": "Premium, calm, editorial med-spa feel. Consult-first for a nervous first-timer. Named provider and before/after are the core trust moves. Low-energy, restrained motion. Template must flex to day spas too (merged niche), but the base DNA is the ELLEMES med-spa pattern.",
+  "runnersUp": [
+    { "slug": "ecobel", "name": "Ecobel Med Spa", "score": 87, "keep": "cleanest section order" },
+    { "slug": "bluedivine", "name": "Blue Divine Aesthetics", "score": 86, "keep": "visit-assignment + VISIA consult hook" }
+  ],
+  "dayspaReference": { "slug": "saltcenter", "name": "The Salt Center", "note": "Source of warmer day-spa voice if the template flexes toward relaxation spas." }
+}

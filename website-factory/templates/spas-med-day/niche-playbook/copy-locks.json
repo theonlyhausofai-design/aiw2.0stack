@@ -1,0 +1,9 @@
+{
+  "$schemaVersion": 1,
+  "ctaPrimary": "Book a free consult",
+  "ctaSecondary": "See treatments",
+  "formHeader": "Book a free consult, no obligation",
+  "formPrivacy": "We only use your details to contact you about your consult. No spam, ever.",
+  "mobileCallLabel": "Call",
+  "thankYouMessage": "Thank you. We will reach out shortly to confirm your consult and answer any questions."
+}

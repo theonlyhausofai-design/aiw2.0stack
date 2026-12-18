@@ -1,0 +1,15 @@
+{
+  "$schemaVersion": 1,
+  "defaultMood": "calm-premium",
+  "moods": {
+    "calm-premium": {
+      "lightingBrief": "Soft, even daylight on a warm neutral set. Calm and editorial, no harsh shadows. Rose and cream accents, a sense of quiet luxury and safety."
+    },
+    "warm-natural": {
+      "lightingBrief": "Warm golden-hour light, natural skin tones, relaxed and human. Suited to day-spa and wellness framing."
+    },
+    "clinical-clean": {
+      "lightingBrief": "Bright, clean, slightly cooler light signalling medical precision and hygiene, still softened to stay inviting."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schemaVersion": 1,
+  "categories": [
+    {
+      "slug": "provider-portraits",
+      "altKeywords": [
+        "provider",
+        "nurse",
+        "injector",
+        "esthetician",
+        "team",
+        "staff"
+      ],
+      "filenameKeywords": [
+        "team",
+        "provider",
+        "staff",
+        "portrait",
+        "headshot"
+      ]
+    },
+    {
+      "slug": "treatment-space",
+      "altKeywords": [
+        "room",
+        "reception",
+        "lobby",
+        "interior",
+        "suite"
+      ],
+      "filenameKeywords": [
+        "room",
+        "space",
+        "interior",
+        "lobby",
+        "suite"
+      ]
+    },
+    {
+      "slug": "before-after",
+      "altKeywords": [
+        "before",
+        "after",
+        "result",
+        "transformation"
+      ],
+      "filenameKeywords": [
+        "before",
+        "after",
+        "result",
+        "ba"
+      ]
+    },
+    {
+      "slug": "detail-texture",
+      "altKeywords": [
+        "product",
+        "serum",
+        "detail",
+        "texture"
+      ],
+      "filenameKeywords": [
+        "product",
+        "detail",
+        "texture",
+        "closeup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "niche_slug": "spas-med-day",
+  "source": "ELLEMES Medical Spa pattern (Module 2D winner, score 95)",
+  "job": "Move a nervous first-timer from researching to booking a low-pressure consult with a named provider.",
+  "primaryCta": { "label": "Book a free consult", "action": "consult-booking-form", "anchor": "#book" },
+  "secondaryCta": { "label": "See treatments", "anchor": "#treatments" },
+  "pages": [
+    {
+      "route": "/",
+      "slug": "home",
+      "title": "Home",
+      "keywordAnchor": "medical spa + day spa in {{city}}",
+      "sections": [
+        "nav",
+        "hero",
+        "trust-strip",
+        "treatments-grid",
+        "honesty-promise-band",
+        "before-after-gallery",
+        "provider-grid",
+        "featured-provider",
+        "what-to-expect",
+        "reviews-wall",
+        "financing-band",
+        "membership-giftcards",
+        "consult-booking",
+        "location",
+        "footer"
+      ]
+    },
+    {
+      "route": "/treatments",
+      "slug": "treatments",
+      "title": "Treatments",
+      "keywordAnchor": "injectables, laser, microneedling, facials in {{city}}",
+      "sections": ["nav", "page-hero", "treatments-grid", "honesty-promise-band", "what-to-expect", "consult-booking", "footer"]
+    },
+    {
+      "route": "/results",
+      "slug": "results",
+      "title": "Real Results",
+      "keywordAnchor": "before and after {{city}} med spa",
+      "sections": ["nav", "page-hero", "before-after-gallery", "reviews-wall", "consult-booking", "footer"]
+    },
+    {
+      "route": "/about",
+      "slug": "about",
+      "title": "About & Team",
+      "keywordAnchor": "meet the team {{business_name}}",
+      "sections": ["nav", "page-hero", "honesty-promise-band", "provider-grid", "featured-provider", "reviews-wall", "consult-booking", "footer"]
+    },
+    {
+      "route": "/membership",
+      "slug": "membership",
+      "title": "Membership & Gift Cards",
+      "keywordAnchor": "med spa membership and gift cards {{city}}",
+      "sections": ["nav", "page-hero", "membership-giftcards", "financing-band", "faq", "consult-booking", "footer"]
+    },
+    {
+      "route": "/contact",
+      "slug": "contact",
+      "title": "Book a Consult",
+      "keywordAnchor": "book consult {{business_name}} {{city}}",
+      "sections": ["nav", "page-hero", "consult-booking", "what-to-expect", "location", "footer"]
+    },
+    {
+      "route": "/privacy",
+      "slug": "privacy",
+      "title": "Privacy Policy",
+      "keywordAnchor": "privacy policy",
+      "sections": ["nav", "legal-body", "footer"]
+    },
+    {
+      "route": "/terms",
+      "slug": "terms",
+      "title": "Terms & Policies",
+      "keywordAnchor": "terms cancellation policy",
+      "sections": ["nav", "legal-body", "footer"]
+    }
+  ],
+  "globalComponents": ["Nav", "Footer", "StickyMobileCTA"],
+  "sectionComponentMap": {
+    "nav": "Nav",
+    "hero": "Hero",
+    "page-hero": "PageHero",
+    "trust-strip": "TrustStrip",
+    "treatments-grid": "TreatmentsGrid",
+    "honesty-promise-band": "HonestyPromiseBand",
+    "before-after-gallery": "BeforeAfterGallery",
+    "provider-grid": "ProviderGrid",
+    "featured-provider": "FeaturedProvider",
+    "what-to-expect": "WhatToExpect",
+    "reviews-wall": "ReviewsWall",
+    "financing-band": "FinancingBand",
+    "membership-giftcards": "MembershipGiftCards",
+    "consult-booking": "ConsultBooking",
+    "location": "Location",
+    "faq": "Faq",
+    "legal-body": "LegalBody",
+    "footer": "Footer"
+  }
+}

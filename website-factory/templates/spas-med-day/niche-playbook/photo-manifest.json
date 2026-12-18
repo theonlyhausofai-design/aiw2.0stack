@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": 1,
+  "stockBan": true,
+  "photoShootBriefRequired": true,
+  "categories": [
+    {
+      "slug": "provider-portraits",
+      "label": "Named provider portraits",
+      "minCount": 2
+    },
+    {
+      "slug": "treatment-space",
+      "label": "Treatment rooms and reception",
+      "minCount": 3
+    },
+    {
+      "slug": "before-after",
+      "label": "Real patient before and after",
+      "minCount": 3
+    },
+    {
+      "slug": "detail-texture",
+      "label": "Products, textures, calm detail shots",
+      "minCount": 3
+    }
+  ]
+}

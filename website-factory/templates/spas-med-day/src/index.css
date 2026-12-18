@@ -1,0 +1,69 @@
+/*
+ * index.css for the spas-med-day niche template. Palette + typography
+ * tokens below are the niche defaults (warm, premium, light). Stage 10.1
+ * rewrites the :root palette per client from brand-dna.js.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces&family=Inter&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Per-niche palette tokens (RGB triplets for tailwind's rgb() alpha) */
+  --primary: 45 46 50;
+  --primary-dark: 33 34 37;
+  --primary-slate: 54 55 60;
+  --accent: 213 181 166;
+  --accent-light: 255 217 199;
+  --accent-dark: 170 144 132;
+  --neutral: 184 173 163;
+  --neutral-dim: 110 100 92;
+  --silver: 231 222 215;
+  --ink: 45 46 50;
+
+  /* Foundation tokens (universal) */
+  --glass-opacity: 0.80;
+  --motion-duration: 600ms;
+  --motion-stagger: 90ms;
+  --motion-easing-premium-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-easing-premium-in: cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+/* Universal foundation rules (apply to every niche) */
+
+html {
+  /* Smart quotes everywhere */
+  quotes: "\201C" "\201D" "\2018" "\2019";
+  /* Variable-font optical sizing */
+  font-optical-sizing: auto;
+}
+
+/* Tabular figures for any number near another number (prices, ratings, counts) */
+.tabular-nums,
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced-motion gate — universal accessibility rule. Components MUST
+   honour this; motion utilities collapse to near-zero duration. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Em-dash audit (universal). No em-dash should ever land in source.
+   This selector exists as a visible debugging surface during dev: if
+   anyone types one, it renders highlighted so we catch it before ship. */
+[data-em-dash-audit]::after {
+  content: attr(data-em-dash-audit);
+  background: yellow;
+  color: red;
+}
